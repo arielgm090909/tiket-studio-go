@@ -1,0 +1,6 @@
+{
+  "name": "Ticket Studio",
+  "description": "Extrae apuestas desde capturas con Gemini, revisa la tabla y genera tickets PNG idénticos a la plantilla, sin Photoshop.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
